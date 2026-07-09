@@ -1,0 +1,78 @@
+{
+  "users": [
+    {
+      "name": "Jeet Lohar",
+      "email": "jeetloharcrj@gmail.com",
+      "password": "Jl@030405",
+      "role": "Student",
+      "createdAt": "2026-07-09T06:38:38.414Z",
+      "id": "g0iQO5z7N5g"
+    }
+  ],
+  "registrations": [
+    {
+      "regNumber": "12321169",
+      "name": "Amit Kumar",
+      "department": "BCA",
+      "semester": "7",
+      "email": "amit@gmail.com",
+      "phone": "1234567890",
+      "enrollmentDate": "2026-07-09",
+      "id": "yjVVbQrEZ3o"
+    },
+    {
+      "regNumber": "12321298",
+      "name": "Jeet Lohar",
+      "department": "CSE",
+      "semester": "7",
+      "email": "jeetloharcrj@gmail.com",
+      "phone": "8250316894",
+      "enrollmentDate": "2026-07-09",
+      "id": "ZRDIdaPP7ys"
+    },
+    {
+      "regNumber": "12321154",
+      "name": "Javed Ahmed Khan",
+      "department": "CSE",
+      "semester": "7",
+      "email": "javed@gmail.com",
+      "phone": "1235467890",
+      "enrollmentDate": "2026-07-09",
+      "id": "-UbIfgZQey4"
+    },
+    {
+      "regNumber": "12345678",
+      "name": "John",
+      "department": "CSE",
+      "semester": "5",
+      "email": "john@gmail.com",
+      "phone": "1234554321",
+      "enrollmentDate": "2026-07-09",
+      "id": "xzNm0y_CU2E"
+    }
+  ],
+  "feedbacks": [
+    {
+      "regNumber": "12321298",
+      "studentName": "Jeet Lohar",
+      "facultyName": "Anurag",
+      "subject": "DSA",
+      "rating": 4,
+      "comments": "NA",
+      "createdAt": "2026-07-09T07:18:57.828Z",
+      "id": "xgkQMrSvxkw"
+    }
+  ],
+  "deregistrations": [
+    {
+      "regNumber": "12345678",
+      "studentName": "John",
+      "department": "CSE",
+      "reason": "NA",
+      "applicationDate": "2026-07-09",
+      "createdAt": "2026-07-09T07:19:37.068Z",
+      "id": "3LDbIDptPX0"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
